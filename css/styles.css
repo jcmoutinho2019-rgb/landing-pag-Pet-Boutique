@@ -1,0 +1,167 @@
+/* Configurações Gerais */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+}
+
+body {
+    background-color: #ffffff;
+    color: #3c184e;
+    text-align: center;
+}
+
+/* Header */
+.header {
+    padding: 20px 5%;
+    text-align: left;
+}
+
+.logo-texto {
+    display: block;
+    font-weight: bold;
+    font-size: 35px;
+    color: #3c184e;
+    margin-bottom: 5px;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+}
+
+.logo-texto img {
+    width: 30px;
+    margin-right: 5px;
+}
+
+/* Banner Principal */
+.hero-section {
+    background-image: url('../img/banner-topo.jpg');
+    background-position: center;
+    background-size: cover;
+    padding: 120px 120px 80px 80px;
+    width: 100%;
+    height: auto;
+}
+
+.hero-card {
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 40px;
+    max-width: 700px;
+    margin: 0 auto;
+    box-shadow: 0px 8px 32px #1f26875e;
+    border-radius: 5px;
+}
+
+.hero-card h1 {
+    font-size: 35px;
+    margin-bottom: 40px;
+    color: #3c184e;
+}
+
+.btn-contato {
+    display: block;
+    width: 200px;
+    margin: 0 auto;
+    background-color: #3c184e;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px; /* Arredondamento leve para o botão */
+}
+
+.btn-contato img {
+    width: 20px;
+}
+
+/* Seção de Serviços */
+.servicos-section {
+    padding: 60px 10%;
+    text-align: left;
+}
+
+.servicos-section h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.lista-servicos {
+    list-style: none;
+    padding: 0 80px 80px 120px;
+}
+
+.lista-servicos li {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.servico-titulo {
+    font-weight: 700;
+    font-style: italic;
+    color: #3c184e;
+}
+
+/* Galeria Responsiva */
+.galeria-fotos {
+    text-align: center;
+}
+
+.galeria-fotos img {
+    display: inline;
+    width: 45%; /* Ocupa quase metade em telas menores */
+    max-width: 200px;
+    box-shadow: 3px 6px 10px 6px #0000005c;
+}
+
+/* Seções Roxas */
+.purple-section {
+    background-color: #3c184e;
+    color: white;
+    padding: 120px 10%;
+}
+
+.purple-section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.social-icons img {
+    display: inline;
+    width: 32px;
+    margin: 0 10px;
+}
+
+/* Marcas */
+.marcas-section {
+    width: 100%;
+    padding: 120px 80px;
+}
+
+.grid-marcas img {
+    display: inline;
+    width: 10%;
+    min-width: 100px;
+    margin: 15px;
+}
+
+/* Mapa */
+.mapa-section {
+    padding: 80px 20%;
+}
+
+.mapa-container {
+    margin-top: 20px;
+    border: 1px solid #ddd;
+}
+
+/* Rodapé */
+.footer {
+    background-color: #3c184e;
+    color: #ffffff;
+    padding: 20px;
+    font-size: 13px;
+}
